@@ -27,7 +27,7 @@
       $("#wrapper").html(encountHtml)
       // 1. ポケモンの画像を取得（https://pokeapi.co/api/v2/pokemon/1）
       //   1-2. jQueryで↑のＵＲＬにアクセスする（ajax)
-      let pika = Math.floor(Math.random() * 151);
+      let pika = Math.floor(Math.random() * (152 - 1) + 1);
       $.ajax({
         url: 'https://pokeapi.co/api/v2/pokemon/' + pika,
         method: 'GET'
